@@ -176,3 +176,61 @@ section {
 .hero {
   background-color: #f5fcff;
 }
+.heading h4 {
+  font-size: 21px;
+  line-height: 1.5;
+  font-weight: 600;
+  color: #282938;
+}
+
+.heading h1 {
+  font-size: 64px;
+  font-weight: 700;
+  color: #282938;
+  padding-top: 15px;
+}
+
+.customer {
+  background-color: #f5fcff;
+}
+
+.image-p {
+  display: flex;
+  flex-direction: column;
+  gap: 42px;
+}
+
+.image-p img {
+  width: 154px;
+  height: auto;
+}
+
+.block-c1 {
+  border: 1.4px solid #006b6a;
+  width: 500px;
+  margin-top: 107px;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.avatar-heading {
+  display: flex;
+  align-items: center;
+  gap: 21px;
+}
+
+.avatar-heading .avatar img {
+  width: 74px;
+  height: 74px;
+}
+
+.header-c {
+  display: flex;
+  flex-direction: column;
+  gap: 42px;
+}
+
+.all-card-c {
+  display: flex;
+  gap: 24px;
+}
